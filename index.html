@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Fallen Leaves</title>
+</head>
+<body>
+	<div class="tree-back">
+		<div class="leaf-back  mid"></div>
+		<div class="leaf-back  slow"></div>
+        <div class="leaf-back  mid"></div>
+		<div class="leaf-back  slow"></div>
+		<div class="leaf-back  fast"></div>
+		<div class="leaf-back  kinda-mid"></div>
+		<div class="leaf-back  v-slow"></div>
+		<div class="leaf-back  v-fast"></div>
+		<div class="leaf-back  kinda-mid"></div>
+		<div class="leaf-back  v-fast"></div>
+        <div class="leaf-back  slow"></div>
+		<div class="leaf-back mid"></div>
+		<div class="leaf-back  slow"></div>
+        <div class="leaf-back  mid"></div>
+		<div class="leaf-back  slow"></div>
+		<div class="leaf-back  fast"></div>
+		<div class="leaf-back  kinda-mid"></div>
+		<div class="leaf-back  v-slow"></div>
+		<div class="leaf-back  v-fast"></div>
+		<div class="leaf-back  kinda-mid"></div>
+		<div class="leaf-back  v-fast"></div>
+        <div class="leaf-back  slow"></div>
+	</div>
+	<div class="tree">
+		<div class="leaf slow"></div>
+        <div class="leaf mid"></div>
+		<div class="leaf slow"></div>
+		<div class="leaf fast"></div>
+		<div class="leaf kinda-mid"></div>
+		<div class="leaf v-slow"></div>
+		<div class="leaf v-fast"></div>
+		<div class="leaf kinda-mid"></div>
+		<div class="leaf v-fast"></div>
+        <div class="leaf slow"></div>
+		<div class="leaf v-v-slow"></div>
+		<div class="leaf slow"></div>
+		<div class="leaf v-slow"></div>	
+		<div class="leaf mid"></div>
+		<div class="leaf v-fast"></div>
+        <div class="leaf slow"></div>
+		<div class="leaf v-v-slow"></div>
+		<div class="leaf slow"></div>
+		<div class="leaf v-fast"></div>
+		<div class="leaf kinda-mid"></div>
+		<div class="leaf v-fast"></div>
+        <div class="leaf slow"></div>
+		<div class="leaf v-v-slow"></div>
+		<div class="leaf slow"></div>
+		<div class="leaf kinda-mid"></div>
+		<div class="leaf slow"></div>
+		<div class="leaf fast"></div>
+		<div class="leaf v-fast"></div>
+        <div class="leaf slow"></div>
+		<div class="leaf v-v-slow"></div>
+		<div class="leaf v-slow"></div>	
+	</div>
+	<div class="tree-front">
+		<div class="leaf-front  mid"></div>
+		<div class="leaf-front  slow"></div>
+        <div class="leaf-front  mid"></div>
+		<div class="leaf-front  slow"></div>
+		<div class="leaf-front  fast"></div>
+		<div class="leaf-front  kinda-mid"></div>
+		<div class="leaf-front  v-slow"></div>
+		<div class="leaf-front  v-fast"></div>
+		<div class="leaf-front  kinda-mid"></div>
+		<div class="leaf-front  mid"></div>
+		<div class="leaf-front  v-fast"></div>
+        <div class="leaf-front  slow"></div>
+		<div class="leaf-front mid"></div>
+		<div class="leaf-front  slow"></div>
+		<div class="leaf-front  slow"></div>
+		<div class="leaf-front  fast"></div>
+		<div class="leaf-front  kinda-mid"></div>
+		<div class="leaf-front  kinda-mid"></div>
+        <div class="leaf-front  mid"></div>
+		<div class="leaf-front  v-slow"></div>
+		<div class="leaf-front  v-fast"></div>
+        <div class="leaf-front  slow"></div>
+		<div class="leaf-front mid"></div>
+		<div class="leaf-front  v-fast"></div>
+		<div class="leaf-front  slow"></div>
+		<div class="leaf-front  slow"></div>
+	</div>
+</body>
+</html>
+
+<style>
+	html, body {
+		z-index: -1;
+		display: flex;
+		justify-content: center;
+		margin: 0;
+		height: 100%;
+		width: 100vw;
+		background-image: linear-gradient(#5a0979, #ffc900);
+	}
+
+	.tree {
+		display: flex;
+		flex-direction: row;
+	}
+	.leaf {
+		position: relative;
+		height: 32px;
+		width: 32px;
+		background-image: url(pictures/yellow.png);
+		transition: 5s;
+		animation-name: fallen;
+		animation-duration: 10s;
+		animation-fill-mode: forwards;
+	}
+
+	@keyframes fallen {
+		from {top: 0;}
+		to {top: 95%;background-image: url(pictures/brown.png)}
+	}
+	.leaf:hover {
+		background-image: url(pictures/brown.png);
+	}
+
+	/*back*/
+	.tree-back {
+		display: flex;
+		flex-direction: row;
+		position: sticky;
+		top: 0;
+		left: 0;
+		z-index: 0;
+	}
+	.leaf-back {
+		position: relative;
+		height: 32px;
+		width: 32px;
+		background-image: url(pictures/green.png);
+		transition: 5s;
+		animation-name: fallen-back;
+		animation-duration: 10s;
+		animation-fill-mode:forwards;
+	}
+	@keyframes fallen-back {
+		from {top: 0; left: 0}
+		to {top: 95%; left:20%;background-image: url(pictures/yellow.png)}
+	}
+	/*front*/
+	.tree-front {
+		display: flex;
+		flex-direction: row;
+		position: sticky;
+		top: 0;
+		left: 50%;
+		z-index: 2;
+	}
+	.leaf-front {
+		position: relative;
+		height: 32px;
+		width: 32px;
+		background-image: url(pictures/green.png);
+		transition: 5s;
+		animation-name: fallen-front;
+		animation-duration: 10s;
+		animation-fill-mode:forwards;
+	}
+	@keyframes fallen-front {
+		from {top: 0; right: 100%}
+		to {top: 95%; right: 95%;background-image: url(pictures/yellow.png)}
+	}
+	.v-fast {
+		animation-duration: 8s;
+	}
+	.fast {
+		animation-duration: 10s;
+	}
+	.kinda-mid {
+		animation-duration: 12;
+	}
+	.mid {
+		animation-duration: 10;
+	}
+	.slow {
+		animation-duration: 16s;
+	}
+	.v-slow {
+		animation-duration: 20s;
+	}
+	.v-v-slow {
+		animation-duration: 22s;
+	}
+</style>
