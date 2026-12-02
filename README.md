@@ -10,7 +10,7 @@ Sunday sites cafe was a weekly challenge with strict rules :
 
 ## Instruction
 *Pick a song you like and make a site based on its title. If you can't choose, shuffle a recent playlist and pick the third song that comes up.*   
-## My sunmission
+## My submission
 By the time I did this instruction, I was listening to *Fallen leaves* by Billy Talent. I used the animation CSS to make the leaves move. Every leaves in its own `<div>` tag  
 
 \~This website is contemplative, there is nothing to do\~    
